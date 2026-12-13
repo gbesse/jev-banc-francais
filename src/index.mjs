@@ -77,7 +77,7 @@ export async function evaluate(cases, provider, options = {}) {
 }
 export function compareReports(a, b) {
   return {
-    accuracyDelta: (b.accuracy ?? 0) - (a.accuracy ?? 0),
+    accuracyDelta: Number.isFinite(a.accuracy) && Number.isFinite(b.accuracy) ? b.accuracy - a.accuracy : null,
     coverageDelta: b.coverage - a.coverage,
     brierDelta: b.meanBrier - a.meanBrier,
   };

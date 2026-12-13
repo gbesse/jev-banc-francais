@@ -129,3 +129,12 @@ npm run demo
 La CI exécute ces vérifications sous Node.js 22 et 24.
 
 Projet indépendant, sans affiliation avec TypeSafe AI ni avec l’administration française. Consultez la [documentation de l’API Jev](https://docs.typesafe.ai/api) et les [limites du modèle](https://docs.typesafe.ai/model-jaggedness/jev-1.13).
+
+
+## Mise à jour / Update / Actualización
+
+Une précision indéfinie faute de décisions couvertes donne un écart indéfini.
+
+Preserve unknown accuracy deltas when either report covers no cases.
+
+Conservar diferencias de exactitud desconocidas cuando un informe no cubre casos.
